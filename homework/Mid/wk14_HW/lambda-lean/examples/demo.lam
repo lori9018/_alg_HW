@@ -1,0 +1,12 @@
+-- demo
+plus 2 3
+fact 4
+let two = succ 1
+mult two two
+fib 6
+fst (pair true false)
+:trace plus 1 1
+omega
+:fuel 50
+omega
+\a b. a
