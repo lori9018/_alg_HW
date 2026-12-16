@@ -1,5 +1,5 @@
 # Lambda Calculus in Lean 4
-
+**AI 聲明**：本專案程式與文件由 AI（claude）協助產生，經人工檢視修改。
 用 Lean 4 從零實作的 **無型別 λ 演算 (untyped λ-calculus)**,附 parser、REPL、Church 編碼函式庫、測試與幾個小證明。
 適合拿來學:λ-calculus、de Bruijn 索引、β-規約、Church 編碼、Y combinator,以及 Lean 4 的基本寫法。
 
