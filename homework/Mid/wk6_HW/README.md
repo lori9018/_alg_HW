@@ -1,3 +1,4 @@
+AI 聲明：本目錄下所有程式（.py）與文件（.md）均由 AI（claude）協助產生，經人工檢視與測試修改。
 # wk6_HW — Lambda Calculus 解譯器
 
 一個用 Python 實作的 **純 Lambda Calculus (λ-演算) 解譯器**，

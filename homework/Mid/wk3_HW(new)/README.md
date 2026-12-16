@@ -1,3 +1,4 @@
+AI 聲明：本目錄下所有程式（.py）與文件（.md）均由 AI（opencode）協助產生，經人工檢視與測試修改。
 # wk3_HW(new) — SAT 求解器（布林可滿足性問題）
 
 用 Python 自製一個 **SAT（Boolean Satisfiability）求解器**：給一個布林運算式（如 `(p or q) and not (p and q)`），判斷是否存在一組變數指派讓整個運算式為真（SAT），並印出其中一組（或全部）解。
